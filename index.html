@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Katana — Operate with precision.</title>
-  <meta name="description" content="Katana is an AI technology and data company. We build systems for operations, data translation, and daily execution. Backed by DW Growth and Capital.">
+  <meta name="description" content="Katana is an AI technology and data company. We build systems for operations and data translation. Backed by DW Growth and Capital.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta property="og:title" content="Katana — Operate with precision.">
   <meta property="og:description" content="AI-native systems for companies, their data, and the people inside them.">
@@ -24,7 +24,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/site.css">
 </head>
 <body data-page="home">
@@ -34,7 +34,7 @@
       <div class="header-inner">
         <a class="brand-lockup" href="/" aria-label="Katana home">
           <span class="brand-logo">
-            <img src="/katana-wordmark.png" width="1014" height="173" alt="Katana">
+            <img src="/katana-header.png" width="346" height="170" alt="Katana">
           </span>
         </a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
@@ -48,7 +48,6 @@
             <div class="nav-dropdown">
               <a href="/products/business">Katana Business<span>Connected operations OS</span></a>
               <a href="/products/veyah">Katana Switch<span>Coming soon</span></a>
-              <a href="/products/personal">Katana Personal<span>App Store</span></a>
             </div>
           </div>
           <a class="nav-link" href="/company" data-nav="company">Company</a>
@@ -58,76 +57,83 @@
       </div>
     </header>
 
-    <main class="container">
-      <section class="hero reveal is-visible">
-        <div class="hero-copy">
-          <p class="hero-kicker">AI · Data · Operations</p>
-          <p class="hero-tagline">Operate with precision.</p>
-          <h1 class="hero-title">Sharper systems for <span class="text-metal">companies, data, and people.</span></h1>
-          <p class="hero-lede">Katana is an AI technology and data company. We build operating systems for how companies run, how data moves, and how people get through the day.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="/contact">Talk to us</a>
-            <a class="btn btn-blade" href="#stack-cut">
-              <span class="btn-blade__mark" aria-hidden="true"></span>
-              Run the Stack Cut
-            </a>
+    <main>
+      <section class="blade-story" id="intro" data-blade-story>
+        <div class="blade-story__pin">
+          <div class="blade-story__panel">
+            <img src="/katana-hero.jpg" alt="Katana, powered by DW Growth and Capital">
           </div>
-          <p class="hero-actions-note"><a href="#products">Explore products →</a></p>
-          <p class="hero-trust powered-by">
-            <span>A DW Growth and Capital company</span>
-            <a href="https://dwgrowthcapital.com/" target="_blank" rel="noopener noreferrer" aria-label="DW Growth and Capital"><img src="/dw-growth-capital.png" width="983" height="185" alt="DW Growth &amp; Capital"></a>
-          </p>
-        </div>
-        <div class="hero-visual">
-          <div class="hero-mark">
-            <img src="/katana-wordmark.png" width="1014" height="173" alt="">
+          <div class="blade-story__copy">
+            <h1>The system your company runs on.</h1>
+            <p class="blade-story__lede">Katana Business is the workspace for work, people, customers, and inventory. Katana Switch moves data in, and nothing is sent until it is approved.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#products">See the product</a>
+              <a class="btn btn-ghost" href="#stack-cut">Run the Stack Cut</a>
+            </div>
           </div>
-          <figure class="hero-device">
-            <video src="/hub-demo.mp4" poster="/katana-hub-screenshot.png" autoplay muted loop playsinline webkit-playsinline preload="auto" aria-label="Katana Business preview"></video>
-          </figure>
+          <p class="blade-story__cue"><i aria-hidden="true"></i><span>Scroll</span></p>
         </div>
       </section>
 
-      <section class="section" id="products" aria-labelledby="products-title">
-        <p class="section-kicker">Products</p>
-        <h2 class="section-title" id="products-title">One company. Three systems.</h2>
-        <p class="section-lede">The same idea, pointed at three problems: run the company, move the data, run the day.</p>
-        <div class="product-grid">
-          <a class="product-card product-card--business reveal" href="/products/business">
-            <div class="product-card-media">
-              <video src="/hub-demo.mp4" poster="/katana-hub-screenshot.png" autoplay muted loop playsinline webkit-playsinline preload="auto" aria-label="Katana Business preview"></video>
+      <section class="tale" id="operate" data-tale aria-labelledby="operate-title">
+        <div class="tale__pin">
+          <ol class="tale__steps">
+            <li><button type="button" data-tale-step="0">The split</button></li>
+            <li><button type="button" data-tale-step="1">The check</button></li>
+            <li><button type="button" data-tale-step="2">The cost</button></li>
+          </ol>
+          <div class="tale__stage">
+            <article class="tale__beat is-on">
+              <p class="tale__index">01</p>
+              <h2 id="operate-title">The work is in one place. The people are in another.</h2>
+              <p>Inventory, customers, and the schedule rarely share a record. Open the workspace and see them in one screen.</p>
+              <a class="tale__go" href="#products" data-studio-go="business:hub">Open the workspace</a>
+            </article>
+            <article class="tale__beat">
+              <p class="tale__index">02</p>
+              <h2>Bring the data in. Nothing is sent until you approve it.</h2>
+              <p>Katana Switch takes a spreadsheet or a connected system and shows the result before it is written.</p>
+              <a class="tale__go" href="#products" data-studio-go="switch:certify">Walk through Switch</a>
+            </article>
+            <article class="tale__beat">
+              <p class="tale__index">03</p>
+              <h2>Then price the stack you already pay for.</h2>
+              <p>Pick the tools. The Stack Cut uses public list prices, so you can check the number yourself.</p>
+              <a class="tale__go" href="#stack-cut">Run the Stack Cut</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <div class="container container--flow">
+
+      <section class="section studio" id="products" data-studio aria-labelledby="products-title">
+        <div class="studio__head">
+          <div>
+            <p class="section-kicker">Product</p>
+            <h2 class="section-title" id="products-title">See the product.</h2>
+          </div>
+          <p class="section-lede">Open a module in Business, or walk through Switch before anything is sent.</p>
+        </div>
+
+        <div class="studio__products" role="tablist" aria-label="Products">
+          <button type="button" class="studio__product is-active" role="tab" aria-selected="true" data-studio-product="business">Katana Business</button>
+          <button type="button" class="studio__product" role="tab" aria-selected="false" data-studio-product="switch">Katana Switch</button>
+        </div>
+
+        <div class="studio__frame">
+          <div class="studio__chips" role="tablist" aria-label="Scenes" data-studio-chips></div>
+          <div class="studio__stage">
+            <figure class="studio__screen">
+              <video data-studio-video poster="/katana-hub-screenshot.png" muted loop playsinline webkit-playsinline preload="metadata" aria-label="Katana product preview"></video>
+            </figure>
+            <div class="studio__detail">
+              <p class="studio__eyebrow" data-studio-kicker>Katana Business</p>
+              <h3 data-studio-title>Hub</h3>
+              <p data-studio-body></p>
+              <a class="studio__link" data-studio-link href="/products/business">Open Katana Business →</a>
             </div>
-            <div class="product-card-body">
-              <p class="product-eyebrow">Connected operations OS</p>
-              <h3>Katana Business</h3>
-              <p>HR, projects, customers, inventory, workforce, and investors — in one system.</p>
-              <span class="product-card-link">Explore Business →</span>
-            </div>
-          </a>
-          <a class="product-card product-card--veyah reveal reveal-delay-1" href="/products/veyah">
-            <div class="product-card-media">
-              <video src="/veyah-landing-demo.mp4" poster="/veyah-landing-poster.png" autoplay muted loop playsinline webkit-playsinline preload="metadata" width="1440" height="900" aria-label="Katana Switch preview"></video>
-            </div>
-            <div class="product-card-body">
-              <p class="product-eyebrow">Data translation</p>
-              <h3>Katana Switch</h3>
-              <span class="product-card-status product-card-status--soon">Coming soon</span>
-              <p>AI data translation. Bring a spreadsheet or a connected system, say where it should go, and send only after the result is certified.</p>
-              <span class="product-card-link">Explore Katana Switch →</span>
-            </div>
-          </a>
-          <a class="product-card product-card--personal reveal reveal-delay-2" href="https://apps.apple.com/us/app/katana-personal/id6813697936" target="_blank" rel="noopener noreferrer">
-            <div class="product-card-media product-card-media--phone">
-              <video src="/personal-demos/personal-today.mp4" poster="/personal-today.jpg" autoplay muted loop playsinline webkit-playsinline preload="metadata" width="390" height="844" aria-label="Katana Personal Today preview"></video>
-            </div>
-            <div class="product-card-body">
-              <p class="product-eyebrow">Daily OS · iPhone</p>
-              <h3>Katana Personal</h3>
-              <span class="product-card-status product-card-status--access">Now on the App Store</span>
-              <p>A calm daily OS: one next step, Ask that can act, Together only if you want it — private on device.</p>
-              <span class="product-card-link">Get it on iPhone →</span>
-            </div>
-          </a>
+          </div>
         </div>
       </section>
 
@@ -135,7 +141,7 @@
         <div class="stack-cut__intro">
           <p class="section-kicker">Stack Cut</p>
           <h2 class="section-title" id="stack-cut-title-home">What does fragmentation cost you?</h2>
-          <p class="section-lede">Pick your tools. See the cut against Katana Business — using real public list prices.</p>
+          <p class="section-lede">Pick the tools you already pay for. The cut updates as you go — real public list prices, not a slide.</p>
         </div>
 
         <div class="stack-cut">
@@ -202,59 +208,33 @@
         </div>
 </section>
 
-      <section class="section" id="thesis" aria-labelledby="thesis-title">
-        <p class="section-kicker">Company</p>
-        <h2 class="section-title" id="thesis-title">Technology, performance, and design.</h2>
-        <p class="section-lede">Innovating sharper solutions for the modern world — AI-native systems that keep meaning intact and work moving.</p>
-        <div class="thesis-grid">
-          <article class="thesis-card reveal">
-            <span class="index">01</span>
-            <h3>AI-native</h3>
-            <p>Intelligence sits inside the work: staffing teams and drafting the next step. Not a chatbot bolted onto a dashboard.</p>
-          </article>
-          <article class="thesis-card reveal reveal-delay-1">
-            <span class="index">02</span>
-            <h3>Data that keeps its meaning</h3>
-            <p>When data moves, it should arrive ready to use — not as another cleanup project.</p>
-          </article>
-          <article class="thesis-card reveal reveal-delay-2">
-            <span class="index">03</span>
-            <h3>One operating idea</h3>
-            <p>Companies, data, and people should not live in twelve disconnected tools. Clarity beats clutter. The next step beats the long list.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="connect" aria-labelledby="connect-title">
+      <section class="section connect-banner" id="connect" aria-labelledby="connect-title">
         <p class="section-kicker">Platform</p>
-        <h2 class="section-title" id="connect-title">How the products connect.</h2>
-        <p class="section-lede">Business runs the company. Katana Switch is how data gets there. Personal is the same heart, pointed at a person.</p>
+        <h2 class="section-title" id="connect-title">How the products connect</h2>
+        <p class="section-lede">Business runs the company. Katana Switch is how data gets there.</p>
         <div class="pipeline">
-          <article class="pipeline-node reveal">
+          <a class="pipeline-node" href="/products/business">
             <span>01</span>
             <h3>Katana Business</h3>
             <p>Connected operations OS. One workspace for work, people, customers, and inventory — instead of eight tools that don’t talk.</p>
-          </article>
+            <span class="product-card-link">Open Business →</span>
+          </a>
           <div class="pipeline-join" aria-hidden="true"></div>
-          <article class="pipeline-node reveal reveal-delay-1">
+          <a class="pipeline-node" href="/products/veyah">
             <span>02</span>
             <h3>Katana Switch</h3>
             <p>AI data translation. Bring a spreadsheet or a connected system, then send only after you can see and approve the result.</p>
-          </article>
-          <div class="pipeline-join" aria-hidden="true"></div>
-          <article class="pipeline-node reveal reveal-delay-2">
-            <span>03</span>
-            <h3>Katana Personal</h3>
-            <p>The same heart, pointed at a person. iPhone daily OS — now on the App Store.</p>
-          </article>
+            <span class="product-card-link">Open Switch →</span>
+          </a>
         </div>
       </section>
 
       <section class="cta-band reveal" aria-labelledby="close-title">
-        <h2 id="close-title">Build with Katana.</h2>
-        <p>For operators, data teams, and anyone who wants a calmer day. Tell us what you’re trying to run.</p>
+        <h2 id="close-title">Talk with us.</h2>
+        <p>Tell us what you run today. We will walk through Business and Switch against that stack.</p>
         <a class="btn btn-primary" href="/contact">Talk to us</a>
       </section>
+      </div>
     </main>
 
     <footer class="site-footer">
@@ -262,7 +242,7 @@
         <div class="footer-brand">
           <a class="brand-lockup" href="/" aria-label="Katana home">
             <span class="brand-logo">
-              <img src="/katana-wordmark.png" width="1014" height="173" alt="Katana">
+              <img src="/katana-header.png" width="272" height="60" alt="Katana">
             </span>
           </a>
           <p class="footer-tagline">Operate with precision.</p>
@@ -271,7 +251,6 @@
           <h2>Products</h2>
           <a href="/products/business">Katana Business</a>
           <a href="/products/veyah">Katana Switch</a>
-          <a href="/products/personal">Katana Personal</a>
         </nav>
         <nav class="footer-col" aria-label="Company">
           <h2>Company</h2>
